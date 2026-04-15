@@ -1,0 +1,17 @@
+[package]
+name = "logi-leaderboard"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+toml = "0.5.2"
+csv = "1"
+serde = { version = "1.0.136", features = ["derive"] }
+chrono = { version = "0.4.44", features = ["serde"] }
+eve_esi = "0.4.9"
+tokio = { version = "1.50.0", features = ["full"] } # for our async runtime  
+oauth2 = "5.0.0"
+
+[[bin]]
+name = "logi-leaderboard"
+path = "main.rs"
